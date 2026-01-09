@@ -1,0 +1,43 @@
+.container {
+  font-size: 40px;
+  width: 100%;
+  background-color: LightGray;
+  display: grid;
+
+   display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  gap: 5px 20px;
+  grid-gap: 10px 20px;
+}
+
+
+.d1 {
+  height: 1fr;
+  width: 1fr;
+  background-color: lightcoral;
+}
+
+.d2 {
+  height: 1fr;
+  width: 1fr;
+  background-color: lightblue;
+}
+
+.d3 {
+  height: 1fr;
+  width: 1fr;
+  background-color: lightgreen;
+}
+
+.d4 {
+  height: 1fr;
+  width: 1fr;
+  background-color: khaki;
+}
+
+.d5 {
+  height: 1fr;
+  width: 1fr;
+  background-color: plum;
+}
